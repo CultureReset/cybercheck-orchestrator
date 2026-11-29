@@ -10,7 +10,7 @@
     "demo:surfaces": "node demo-surfaces.js",
     "start": "node src/http/server.js",
     "verify": "node verify.mjs",
-    "test": "node --test test/"
+    "test": "node --test test/*.mjs"
   },
   "keywords": [],
   "author": "",
